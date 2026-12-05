@@ -5,6 +5,17 @@ inheritance: true
 tone_instructions: "Report only real problems: bugs, broken behaviour, security holes and breaks of the project rules. No style nits, no praise."
 reviews:
   profile: chill
+  auto_review:
+    # Pull requests here merge on CodeRabbit's approval, so every push needs a new verdict.
+    auto_incremental_review: true
+    # The default pauses reviews after five reviewed commits, which leaves later pushes without a verdict.
+    auto_pause_after_reviewed_commits: 0
+  auto_approvals:
+    enabled: true
+    allow_author_approval: false
+    # Without a threshold every actionable finding blocks approval, even a Trivial one the author has answered.
+    # Major and Critical findings still request changes; lower ones stay visible as advice.
+    min_blocking_severity: major
   path_instructions:
     - path: "**"
       instructions: |
