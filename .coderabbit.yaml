@@ -6,10 +6,8 @@ tone_instructions: "Report only real problems: bugs, broken behaviour, security 
 reviews:
   profile: quiet
   auto_review:
-    # Pull requests here merge on CodeRabbit's approval, so every push needs a new verdict.
-    auto_incremental_review: true
-    # The default pauses reviews after five reviewed commits, which leaves later pushes without a verdict.
-    auto_pause_after_reviewed_commits: 0
+    # Reviews are requested by a scheduled `@coderabbitai review` once CI is green, so none runs on open or push.
+    enabled: false
   auto_approvals:
     enabled: true
     allow_author_approval: false
