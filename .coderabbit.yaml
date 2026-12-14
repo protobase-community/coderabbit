@@ -192,7 +192,5 @@ knowledge_base:
     filePatterns:
       - files: "CONTRIBUTING.md,.github/CONTRIBUTING.md"
         applyTo: "**"
-      - files: "protobase-community/.github:.github/ai-review/prompts/review.md"
-        applyTo: "**"
       - files: ".github:CONTRIBUTING.md"
         applyTo: "**"
